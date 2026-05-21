@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#1d2d6b">
+  <title>T1K25 | Blueprint of Youth</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Allura&family=Anton&family=Bebas+Neue&family=League+Spartan:wght@400;600;700;800&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="members.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body data-page="backdrop">
+  <main class="backdrop-shell">
+    <section class="led-stage fullscreen-stage">
+      <div class="noise-layer"></div>
+      <div class="grid-layer"></div>
+      <div class="axis axis-horizontal"></div>
+      <div class="axis axis-vertical"></div>
+      <div class="scan-line"></div>
+
+      <div class="formula-cloud">
+        <span style="top: 9%; left: 8%;">n! = 1 · 2 · 3 · ... · n</span>
+        <span style="top: 11%; right: 10%;">0! = 1</span>
+        <span style="top: 17%; left: 13%;">P(n,r) = n! / (n-r)!</span>
+        <span style="top: 18%; right: 14%;">C(n,r) = n! / (r!(n-r)!)</span>
+        <span style="top: 23%; left: 6%;">C(n,r) = C(n,n-r)</span>
+        <span style="top: 26%; right: 9%;">C(n,k) = C(n-1,k-1) + C(n-1,k)</span>
+        <span style="top: 31%; left: 11%;">(x + y)<sup>n</sup> = Σ C(n,k)x<sup>n-k</sup>y<sup>k</sup></span>
+        <span style="top: 34%; right: 17%;">Σ C(n,k) = 2<sup>n</sup></span>
+        <span style="top: 39%; left: 8%;">Σ kC(n,k) = n2<sup>n-1</sup></span>
+        <span style="top: 42%; right: 8%;">|A ∪ B| = |A| + |B| - |A ∩ B|</span>
+        <span style="top: 48%; left: 5%;">C(n+r-1,r) = C(n+r-1,n-1)</span>
+        <span style="top: 51%; right: 13%;">1 + C(n,1) + C(n,2) + ... + C(n,n)</span>
+        <span style="top: 58%; left: 12%;">!n = n!(1 - 1/1! + 1/2! - ... + (-1)<sup>n</sup>/n!)</span>
+        <span style="top: 61%; right: 10%;">S(n,k) = S(n-1,k-1) + kS(n-1,k)</span>
+        <span style="top: 67%; left: 7%;">C(2n,n) / (n+1) = Catalan(n)</span>
+        <span style="top: 70%; right: 17%;">(1 + x)<sup>n</sup> = Σ C(n,k)x<sup>k</sup></span>
+        <span style="top: 76%; left: 14%;">(1 + x)<sup>n</sup>(1 + x)<sup>m</sup> = (1 + x)<sup>n+m</sup></span>
+        <span style="top: 78%; right: 11%;">∏(1 + x<sup>aᵢ</sup>)</span>
+        <span style="top: 83%; left: 9%;">C(n,0) + C(n,2) + C(n,4) + ... = 2<sup>n-1</sup></span>
+        <span style="top: 86%; right: 14%;">Pascal Triangle / Inclusion-Exclusion / Stars and Bars</span>
+      </div>
+
+      <div class="vector-lines">
+        <span class="vector a"></span>
+        <span class="vector b"></span>
+        <span class="vector c"></span>
+      </div>
+
+      <div class="stage-copy">
+        <p class="stage-caption">Mathematics Department / K25 Archive</p>
+        <div class="hero-logo" aria-label="T1K25 logo">
+          <img class="hero-logo-image" src="logo-t1k25-white.png" alt="T1K25 logo">
+        </div>
+        <p class="stage-subtitle">Chuyên Toán Hơi Khó Đoán</p>
+
+        <div class="search-panel" id="searchPanel">
+          <p class="search-overline">Mini Profile Gateway</p>
+          <form class="search-form" id="profileSearchForm" autocomplete="off">
+            <div class="search-field">
+              <input
+                id="profileSearchInput"
+                name="profileSearch"
+                type="text"
+                inputmode="search"
+                placeholder="Nhập SBD hoặc tên"
+                aria-label="Nhập số báo danh hoặc tên thành viên"
+              >
+              <button type="submit">Mở</button>
+            </div>
+          </form>
+          <p class="search-status" id="searchStatus">VD: 400424 hoặc Hồ Hải Đăng</p>
+          <div class="search-results" id="searchResults" hidden></div>
+        </div>
+      </div>
+
+      <div class="signatures-strip">
+        <div class="signatures-track" id="signatureTrack"></div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
